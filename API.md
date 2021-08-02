@@ -25,7 +25,13 @@ Returns a Vector4 linearly interpolated between this Vector4 and the given goal 
 
 Note: the alpha value is not limited to the range [0, 1].
 ### number Vector4:Dot ( Vector4 other )
-Returns a scalar dot product of the two vectors
+Returns a scalar [dot product](https://en.wikipedia.org/wiki/Dot_product) of the two vectors
 
-### Boolean Vector4:FuzzyEq ( Vector4 other, number epsilon = 0.00001 aka 1e-5 )
-Returns true if the other Vector3 falls within the epsilon radius of this Vector4.
+### boolean Vector4:FuzzyEq ( Vector4 other, number epsilon = 0.00001 aka 1e-5 )
+Returns true if the other Vector4 falls within the epsilon radius of this Vector4.
+
+### number Vector4:GetAngleBetweenVectors(Vector4 other)
+Returns the angle between itself and other Vector4 in radians.
+
+### Vector4 Vector4:Project(Vector4 other)
+Returns the Vector4 [projected](https://en.wikipedia.org/wiki/Vector_projection) onto another Vector4
