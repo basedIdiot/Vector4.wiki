@@ -35,3 +35,8 @@ Returns the angle between itself and other Vector4 in radians.
 
 ### Vector4 Vector4:Project(Vector4 other)
 Returns the Vector4 [projected](https://en.wikipedia.org/wiki/Vector_projection) onto another Vector4
+
+## Operators
+***
+
+### Vector4  Vector4 * Vector4
